@@ -1,0 +1,58 @@
+body {
+    background: url("../Images/Background 1.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 10px;
+    color: white;
+    text-align: center;
+}
+
+/* Boîtes adaptables pour mobile */
+.boite {
+    background: rgba(0, 0, 0, 0.85);
+    width: 90%;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #f1c40f;
+    border-radius: 15px;
+}
+
+/* On grossit tout pour le tactile */
+input, button {
+    padding: 15px;
+    font-size: 18px;
+    width: 85%;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: #c0392b;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#resultat {
+    display: none;
+    background: white;
+    color: black;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.liste { text-align: left; }
+
+
+
+
+
+
+
+
